@@ -34,7 +34,7 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 
 1. Download `ifrocket-editor.exe` (or the portable `.zip`) from [Releases](https://github.com/ifrocket/editor/releases/latest).
 2. Put it in its own folder, for example `C:\Tools\ifrocket.editor\`, and run it.
-3. On first start a small welcome card asks whether you want **"Open with ifrocket.editor"** in the Explorer right-click menu. Pick what you like, you can change it later in **Settings → Windows**.
+3. On first start a small welcome card offers a **Start menu entry**, a **desktop shortcut** and **"Open with ifrocket.editor"** in the Explorer right-click menu. Pick what you like, you can change it later in **Settings → Windows**. To pin the editor to Start, right-click it in **All apps** and choose **Pin to Start**.
 
 > 🛡️ Windows SmartScreen may warn you the first time because the app is not code-signed yet: choose **More info → Run anyway**.
 

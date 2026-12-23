@@ -106,7 +106,9 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 
 ## 🔄 Updating
 
-Close the editor, replace the old `ifrocket-editor.exe` with the new one and start it again. Your settings, session and history stay in the `data` folder beside the EXE.
+ifrocket.editor looks for a new release once a day and installs it quietly in the background. A pink **"ready · Restart"** pill appears in the status bar: click it, or just open the editor next time. The download is checked against its SHA-256 before it replaces anything. Prefer to do it yourself? Turn off **Settings → Privacy → Update automatically**, or check any time from **About**.
+
+To update by hand, close the editor, replace the old `ifrocket-editor.exe` with the new one and start it again. Your settings, session and history stay in the `data` folder beside the EXE.
 
 ## 🧹 Removing
 

@@ -87,7 +87,10 @@ Sending it is optional: you can turn it off at any time with the "Send
 optional anonymous data" setting in the Software. When it is turned off, no
 usage data is sent.
 
-The Software may also connect to GitHub to check for updates.
+The Software may also connect to GitHub to check for updates (at most once a
+day) and, when "Update automatically" is on, to download a new version. These
+checks send nothing but an ordinary web request. Both can be turned off in the
+Software's settings.
 
 9. NO WARRANTY
 

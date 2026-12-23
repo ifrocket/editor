@@ -1,0 +1,121 @@
+ifrocket.editor — Freeware License Agreement
+
+Copyright (c) 2026 ifrocket (https://ifrocket.com). All rights reserved.
+
+ifrocket.editor is freeware: it is free to download and use, but it is not
+open source and it is not public domain. By installing, copying or using the
+Software you agree to the terms of this agreement. If you do not agree, do not
+use the Software.
+
+1. DEFINITIONS
+
+"Software" means ifrocket.editor, including its executable files, any
+documentation and any updates supplied by ifrocket. It does not include the
+third-party components described in Section 7. "You" means the person or
+organization using the Software.
+
+2. LICENSE GRANT
+
+ifrocket grants you a free, non-exclusive, worldwide license to download,
+install and use any number of copies of the Software for any lawful purpose,
+including personal, educational and professional use, such as developing
+websites for your clients or your employer.
+
+3. REDISTRIBUTION
+
+You may share the Software with others, for example on a website or a download
+portal, provided that:
+
+  a) you distribute the complete, unmodified release package as published by
+     ifrocket, including this LICENSE file;
+  b) you do not charge any fee for the Software or for access to it;
+  c) you do not bundle it with other software, installers, download managers,
+     advertising or any other wrapper; and
+  d) you do not suggest that ifrocket endorses you or your product.
+
+4. RESTRICTIONS
+
+You may not, and may not allow anyone else to:
+
+  a) sell, rent, lease or sublicense the Software, or include it in any
+     product, bundle or service that is sold or offered for a fee;
+  b) modify, translate or adapt the Software, or create derivative works
+     based on it;
+  c) reverse engineer, decompile or disassemble the Software, except to the
+     extent that applicable law expressly permits this despite this
+     limitation;
+  d) remove or alter any copyright, trademark or license notices; or
+  e) use the names "ifrocket" or "editor" or their logos to promote any
+     other product or service.
+
+5. OWNERSHIP
+
+The Software is licensed, not sold. ifrocket keeps all rights, title and
+interest in the Software, including its source code, design, names and logos.
+All rights not expressly granted in this agreement are reserved by ifrocket.
+
+6. UPDATES AND FUTURE VERSIONS
+
+ifrocket may release updates and may change the terms under which future
+versions are offered. Each version of the Software is governed by the license
+supplied with it. ifrocket may also offer the Software under other terms,
+including paid commercial licenses.
+
+7. THIRD-PARTY SOFTWARE
+
+The Software includes Scintilla and Lexilla, and the Plus Jakarta Sans,
+Source Code Pro, JetBrains Mono, Fira Code and IBM Plex Mono fonts. These
+components remain subject to their own license terms, which are reproduced in
+the THIRD-PARTY-NOTICES.txt file and in the About window of the Software.
+
+8. PRIVACY AND ANONYMOUS DATA
+
+The Software does not collect or send personal data. It never sends your
+name, e-mail address, file names, folder names or the contents of your files.
+
+To understand how the Software is used and to improve it, the Software sends
+ifrocket one anonymous installation notice, once, after its first start. It
+holds only: the name, version and release channel of the Software, a random
+installation number made by the Software (not derived from your computer or
+from you), the platform (Windows) and its version, the processor type (such
+as x64), the interface language and the event (installation). The server uses
+the address of the connection only to tell the country and keeps the country
+code alone, never the address. If the notice cannot be sent (no connection, or
+the server cannot take it), it is tried again later until it is sent once.
+This data does not identify you and is not sold or shared with advertisers.
+Sending it is optional: you can turn it off at any time with the "Send
+optional anonymous data" setting in the Software. When it is turned off, no
+usage data is sent.
+
+The Software may also connect to GitHub to check for updates.
+
+9. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. YOU USE THE SOFTWARE AT
+YOUR OWN RISK.
+
+10. LIMITATION OF LIABILITY
+
+TO THE MAXIMUM EXTENT PERMITTED BY LAW, IFROCKET SHALL NOT BE LIABLE FOR ANY
+DAMAGES ARISING FROM THE USE OF OR INABILITY TO USE THE SOFTWARE, INCLUDING
+LOSS OF DATA, LOSS OF PROFITS OR BUSINESS INTERRUPTION, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGES. You are responsible for backing up your files.
+
+11. TERMINATION
+
+This license ends automatically if you break any of its terms. When it ends,
+you must stop using the Software and delete all copies in your possession.
+
+12. GOVERNING LAW
+
+This agreement is governed by the laws of the Republic of Türkiye.
+
+13. GENERAL
+
+If any provision of this agreement is held unenforceable, the remaining
+provisions stay in effect. This agreement is the entire agreement between you
+and ifrocket regarding the Software.
+
+Contact: https://ifrocket.com

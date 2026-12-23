@@ -1,16 +1,16 @@
 {
-    "version":  "0.04-beta",
-    "tag":  "v0.04-beta",
+    "version":  "0.05-beta",
+    "tag":  "v0.05-beta",
     "prerelease":  true,
-    "publishedAt":  "2026-12-23T13:55:50Z",
+    "publishedAt":  "2026-12-23T14:34:30Z",
     "exe":  {
                 "name":  "ifrocket-editor.exe",
-                "sha256":  "2d53b479107083cad668b214df75e8b0d44ddb4680eea00f5c3c9b048d0ec3f6",
-                "url":  "https://github.com/ifrocket/editor/releases/download/v0.04-beta/ifrocket-editor.exe"
+                "sha256":  "b9941578dcab9e08072e9bd461b74aee971a7c859bb9a1722838f65e84242ba0",
+                "url":  "https://github.com/ifrocket/editor/releases/download/v0.05-beta/ifrocket-editor.exe"
             },
     "zip":  {
-                "name":  "ifrocket-editor-v0.04-beta-win64-portable.zip",
-                "sha256":  "a3b8197b700c87c2324ea7cf17c239ef2938aaaa891de1ee7ba9ad8f74aeae22",
-                "url":  "https://github.com/ifrocket/editor/releases/download/v0.04-beta/ifrocket-editor-v0.04-beta-win64-portable.zip"
+                "name":  "ifrocket-editor-v0.05-beta-win64-portable.zip",
+                "sha256":  "af9356deee2b56fd4bcf6d6bcbe5914259434dc2416edcb24b5257b6c2188948",
+                "url":  "https://github.com/ifrocket/editor/releases/download/v0.05-beta/ifrocket-editor-v0.05-beta-win64-portable.zip"
             }
 }

@@ -34,7 +34,7 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 
 1. Download `ifrocket-editor.exe` (or the portable `.zip`) from [Releases](https://github.com/ifrocket/editor/releases/latest).
 2. Put it in its own folder, for example `C:\Tools\ifrocket.editor\`, and run it.
-3. On first start a small welcome card offers a **Start menu entry**, a **desktop shortcut** and **"Open with ifrocket.editor"** in the Explorer right-click menu. Pick what you like, you can change it later in **Settings → Windows**. To pin the editor to Start, right-click it in **All apps** and choose **Pin to Start**.
+3. On first start a small welcome card offers a **Start menu entry**, a **desktop shortcut** and **"Open with ifrocket.editor"** in the Explorer right-click menu. Pick what you like, you can change it later in **Settings → Windows**. To pin the editor to Start, right-click it in **All apps** and choose **Pin to Start**. To open a file type with it by default, turn on **Show in "Open with"** there and press **Default app → Choose**: Windows asks you to pick the types yourself.
 
 > 🛡️ Windows SmartScreen may warn you the first time because the app is not code-signed yet: choose **More info → Run anyway**.
 
@@ -88,7 +88,7 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 
 ### 🖼️ Previews and pictures
 
-- **JSON and SVG preview** on the right, updated as you type (**Ctrl+Shift+V**). Broken JSON points you to the exact spot.
+- **JSON, SVG and Markdown preview** on the right, updated as you type (**Ctrl+Shift+V**). Broken JSON points you to the exact spot. The Markdown page shows headings, lists, tasks, tables, quotes and code, and its links work.
 - Images (PNG, JPG, GIF, WebP, ICO, BMP, TIFF) open in their own tab: zoom around the cursor, drag to pan, fit or 1:1.
 
 ### 🧰 And the little things

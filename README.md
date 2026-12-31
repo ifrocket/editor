@@ -21,7 +21,7 @@
 
 ## ✨ Why another editor?
 
-Because opening a file should feel instant. ifrocket.editor draws its first frame in about **75 ms**, is a single portable **EXE of about 3.5 MB**, and needs no installer, no runtime and no browser engine. It started life as the code editor inside [ifrocket.launchpad](https://github.com/ifrocket/launchpad), people loved how it looked, so it grew into an editor of its own.
+Because opening a file should feel instant. ifrocket.editor draws its first frame in about **75 ms**, weighs around **5 MB** as a single self-contained EXE (31 languages, bundled coding fonts and 22 bespoke file icons packed inside, zero external DLLs), and needs no installer, no runtime and no browser engine. It started life as the code editor inside [ifrocket.launchpad](https://github.com/ifrocket/launchpad), people loved how it looked, so it grew into an editor of its own.
 
 - 🚀 **Opens when you click.** Native code, Scintilla inside, no Electron, no .NET, no WebView.
 - 🎀 **Looks sweet.** A soft white and pink theme, a matching dark theme, rounded menus and dialogs, its own title bar.
@@ -69,13 +69,15 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 
 ### ⌨️ Editing that feels right
 
+- **Context-aware code completion (`Ctrl+Space`):** auto-suggestions across PHP, HTML, CSS, JavaScript/TypeScript, SQL, Python and more—combining language dictionaries with identifiers from your open file, open tabs and open folder, plus auto-closing HTML/XML tags.
+- **Built-in error checking:** flags invalid JSON, mismatched or unclosed brackets, and mismatched/unclosed HTML and XML tags as you edit—with highlighted error spans, hover detail cards and a clickable counter in the status bar.
 - Find and replace with regular expressions, match case and whole word.
 - **Column selection** with the middle mouse button (like PhpStorm), Alt+drag or Alt+Shift+arrows.
 - Multiple cursors (**Alt+J**, **Ctrl+Shift+L**), duplicate line (**Ctrl+D**), move lines, sort, remove duplicates, trim spaces.
 - Toggle comments (**Ctrl+/**), bookmarks (**Ctrl+F2**, **F8**), smart brackets and quotes, auto indent.
 - **Transform:** Base64, URL and HTML entities, camelCase / snake_case / kebab-case, MD5, SHA-256, UUID, date and time.
 - Format JSON and XML with **Shift+Alt+F**.
-- Syntax highlighting for **PHP** (inside HTML), **HTML**, **CSS**, **JavaScript / TypeScript** and **JSON**. More languages are on the way.
+- Syntax highlighting for **31 languages**—including PHP (inside HTML), HTML, CSS, JS/TS, JSON, SQL, Python, C/C++, C#, Java, Go, Kotlin, Swift, Rust, XML/SVG, Markdown, YAML, TOML, PowerShell and Bash—plus bespoke file icons for registered file types.
 
 ### 🎨 Easy on the eyes
 
@@ -96,7 +98,7 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 - Detects UTF-8, UTF-8 BOM, UTF-16 and Windows-1254, CRLF or LF, and converts between them.
 - Notices files changed on disk and reloads them quietly when you have no unsaved edits.
 - Prints with colors, line numbers and page headers (**Ctrl+P**).
-- Interface in **English** and **Türkçe**, more languages coming before 1.0.
+- Interface in **6 languages:** **English**, **Türkçe**, **Français**, **Deutsch**, **Русский** and **Español**.
 
 <div align="center">
 <img src="img/light-settings.png" alt="The settings window">

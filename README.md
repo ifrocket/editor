@@ -32,7 +32,7 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 
 ## 🚀 Quick start
 
-1. Download `ifrocket-editor.exe` (or the portable `.zip`) from [Releases](https://github.com/ifrocket/editor/releases/latest).
+1. Download `ifrocket.editor.exe` (or the portable `.zip`) from [Releases](https://github.com/ifrocket/editor/releases/latest).
 2. Put it in its own folder, for example `C:\Tools\ifrocket.editor\`, and run it.
 3. On first start a small welcome card offers a **Start menu entry**, a **desktop shortcut** and **"Open with ifrocket.editor"** in the Explorer right-click menu. Pick what you like, you can change it later in **Settings → Windows**. To pin the editor to Start, right-click it in **All apps** and choose **Pin to Start**. To open a file type with it by default, turn on **Show in "Open with"** there and press **Default app → Choose**: Windows asks you to pick the types yourself.
 
@@ -108,7 +108,7 @@ Because opening a file should feel instant. ifrocket.editor draws its first fram
 
 ifrocket.editor looks for a new release each time it starts and installs it quietly in the background. A pink **"ready · Restart"** pill appears in the status bar: click it, or just open the editor next time. The download is checked against its SHA-256 before it replaces anything. Prefer to do it yourself? Turn off **Settings → Privacy → Update automatically**: the pill then offers the new version, and one click installs it and restarts. **About** does the same: one click checks, installs and restarts.
 
-To update by hand, close the editor, replace the old `ifrocket-editor.exe` with the new one and start it again. Your settings, session and history stay in the `data` folder beside the EXE.
+To update by hand, close the editor, replace the old `ifrocket.editor.exe` with the new one and start it again. Your settings, session and history stay in the `data` folder beside the EXE.
 
 ## 🧹 Removing
 

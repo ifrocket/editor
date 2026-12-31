@@ -21,7 +21,7 @@
 
 ## ✨ Why another editor?
 
-Because opening a file should feel instant. ifrocket.editor draws its first frame in about **75 ms**, weighs around **5 MB** as a single self-contained EXE (31 languages, bundled coding fonts and 22 bespoke file icons packed inside, zero external DLLs), and needs no installer, no runtime and no browser engine. It started life as the code editor inside [ifrocket.launchpad](https://github.com/ifrocket/launchpad), people loved how it looked, so it grew into an editor of its own.
+Because opening a file should feel instant. ifrocket.editor is ultra-compact, lightweight, and ready in the blink of an eye—a single self-contained EXE with 31 languages, bundled coding fonts, and bespoke file icons packed inside, needing no installer, no runtime, no external DLLs, and no browser engine. It started life as the code editor inside [ifrocket.launchpad](https://github.com/ifrocket/launchpad), people loved how it looked, so it grew into an editor of its own.
 
 - 🚀 **Opens when you click.** Native code, Scintilla inside, no Electron, no .NET, no WebView.
 - 🎀 **Looks sweet.** A soft white and pink theme, a matching dark theme, rounded menus and dialogs, its own title bar.
